@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - BAPE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="assets/img/Bape-Shark-LOGO.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/img/Bape-Shark-LOGO.png" alt="BAPE Logo">
+                </a>
+            </div>
+            
+            <div class="header-actions">
+                <div class="user-actions">
+                    <a href="login.html" class="user-icon">👤</a>
+                    <a href="#" class="cart-icon" id="cart-icon">🛒<span class="cart-count">0</span></a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn">☰</button>
+        </div>
+        
+        <nav class="main-nav" id="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html" class="active">Tienda</a></li>
+                <li><a href="AboutMe.html">About</a></li>
+                <li><a href="estimacion.html">Estimación</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="header-divider"></div>
+
+    <!-- Main Content -->
+    <main class="store-page">
+        <div class="container">
+            <h1 class="page-title">Tienda BAPE</h1>
+            
+            <div class="store-grid">
+                <!-- Sidebar de Categorías -->
+                <aside class="store-sidebar">
+                    <div class="categories-panel">
+                        <h2>Categorías</h2>
+                        
+                        <div class="category-filter">
+                            <input type="text" placeholder="Buscar categoría..." class="filter-input">
+                        </div>
+                        
+                        <div class="categories-list">
+                            <!-- Camisetas -->
+                            <div class="category-item">
+                                <button class="category-toggle" data-category="camisetas">
+                                    <span>Camisetas</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div class="subcategories" id="camisetas-subcategories">
+                                    <a href="#" class="subcategory-item">T-Shirts Básicas</a>
+                                    <a href="#" class="subcategory-item">Camisetas Estampadas</a>
+                                    <a href="#" class="subcategory-item">Limited Edition</a>
+                                    <a href="#" class="subcategory-item">Collaborations</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Shorts -->
+                            <div class="category-item">
+                                <button class="category-toggle" data-category="shorts">
+                                    <span>Shorts</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div class="subcategories" id="shorts-subcategories">
+                                    <a href="#" class="subcategory-item">Shorts Deportivos</a>
+                                    <a href="#" class="subcategory-item">Shorts Casual</a>
+                                    <a href="#" class="subcategory-item">Shorts de Baño</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Gorros y Gorras -->
+                            <div class="category-item">
+                                <button class="category-toggle" data-category="gorros">
+                                    <span>Gorros y Gorras</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div class="subcategories" id="gorros-subcategories">
+                                    <a href="#" class="subcategory-item">Gorras Snapback</a>
+                                    <a href="#" class="subcategory-item">Gorros de Punto</a>
+                                    <a href="#" class="subcategory-item">Bucket Hats</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Sudaderas -->
+                            <div class="category-item">
+                                <button class="category-toggle" data-category="sudadera">
+                                    <span>Sudaderas</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div class="subcategories" id="sudadera-subcategories">
+                                    <a href="#" class="subcategory-item">Hoodies</a>
+                                    <a href="#" class="subcategory-item">Crewnecks</a>
+                                    <a href="#" class="subcategory-item">Zip-Ups</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Productos Electronicos -->
+                            <div class="category-item">
+                                <button class="category-toggle" data-category="electronicos">
+                                    <span>Productos Electrónicos</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div class="subcategories" id="electronicos-subcategories">
+                                    <a href="#" class="subcategory-item">Auriculares</a>
+                                    <a href="#" class="subcategory-item">Fundas para Móvil</a>
+                                    <a href="#" class="subcategory-item">Accesorios</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Zapatos -->
+                            <div class="category-item">
+                                <button class="category-toggle" data-category="zapatos">
+                                    <span>Zapatos</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div class="subcategories" id="zapatos-subcategories">
+                                    <a href="#" class="subcategory-item">Sneakers</a>
+                                    <a href="#" class="subcategory-item">Zapatillas Deportivas</a>
+                                    <a href="#" class="subcategory-item">Collaboration Shoes</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Accesorios -->
+                            <div class="category-item">
+                                <button class="category-toggle" data-category="accesorios">
+                                    <span>Accesorios</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div class="subcategories" id="accesorios-subcategories">
+                                    <a href="#" class="subcategory-item">Mochilas</a>
+                                    <a href="#" class="subcategory-item">Billeteras</a>
+                                    <a href="#" class="subcategory-item">Llaveros</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Filtros de Precio -->
+                    <div class="filters-panel">
+                        <h3>Filtrar por Precio</h3>
+                        <div class="price-filter">
+                            <input type="range" min="0" max="500" value="250" class="price-slider" id="price-slider">
+                            <div class="price-values">
+                                <span>$0</span>
+                                <span>$250</span>
+                                <span>$500</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Filtros de Tallas -->
+                    <div class="filters-panel">
+                        <h3>Tallas</h3>
+                        <div class="size-filters">
+                            <label class="size-checkbox">
+                                <input type="checkbox" name="size" value="S">
+                                <span>S</span>
+                            </label>
+                            <label class="size-checkbox">
+                                <input type="checkbox" name="size" value="M">
+                                <span>M</span>
+                            </label>
+                            <label class="size-checkbox">
+                                <input type="checkbox" name="size" value="L">
+                                <span>L</span>
+                            </label>
+                            <label class="size-checkbox">
+                                <input type="checkbox" name="size" value="XL">
+                                <span>XL</span>
+                            </label>
+                        </div>
+                    </div>
+                </aside>
+                
+                <!-- Contenido Principal de la Tienda -->
+                <div class="store-content">
+                    <!-- Banner de Destacados -->
+                    <div class="featured-banner">
+                        <div class="banner-content">
+                            <h2>COLECCIÓN VERANO 2024</h2>
+                            <p>Descubre las nuevas incorporaciones con diseños exclusivos</p>
+                            <a href="#" class="cta-button">Ver Colección</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Barra de Herramientas -->
+                    <div class="store-toolbar">
+                        <div class="results-count">
+                            <span>Mostrando 24 de 128 productos</span>
+                        </div>
+                        <div class="sort-options">
+                            <select id="sort-select">
+                                <option value="popular">Más populares</option>
+                                <option value="newest">Más recientes</option>
+                                <option value="price-low">Precio: menor a mayor</option>
+                                <option value="price-high">Precio: mayor a menor</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Grid de Productos -->
+                    <div class="products-grid store-products">
+                        <!-- Producto 1 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+T-Shirt" alt="BAPE T-Shirt" class="product-front">
+                                <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Back+View" alt="BAPE T-Shirt Back" class="product-back">
+                                <div class="product-badge">Nuevo</div>
+                            </div>
+                            <div class="product-info">
+                                <h3>REP High Quality 5-001 CC</h3>
+                                <p class="product-desc">Camiseta algodón premium, talla M</p>
+                                <div class="product-price">
+                                    <span class="current-price">$24.72</span>
+                                    <span class="original-price">$26.02</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="wishlist-btn" title="Añadir a favoritos">❤️</button>
+                                    <button class="add-to-cart">Comprar Ahora</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Producto 2 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+Hoodie" alt="BAPE Hoodie" class="product-front">
+                                <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Back+View" alt="BAPE Hoodie Back" class="product-back">
+                            </div>
+                            <div class="product-info">
+                                <h3>BAPE Shark Hoodie</h3>
+                                <p class="product-desc">Sudadera con capucha, talla L</p>
+                                <div class="product-price">
+                                    <span class="current-price">$89.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="wishlist-btn" title="Añadir a favoritos">❤️</button>
+                                    <button class="add-to-cart">Comprar Ahora</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Producto 3 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+Cap" alt="BAPE Cap" class="product-front">
+                                <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Side+View" alt="BAPE Cap Side" class="product-back">
+                                <div class="product-badge">-15%</div>
+                            </div>
+                            <div class="product-info">
+                                <h3>BAPE Shark Cap</h3>
+                                <p class="product-desc">Gorra ajustable, única</p>
+                                <div class="product-price">
+                                    <span class="current-price">$45.99</span>
+                                    <span class="original-price">$54.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="wishlist-btn" title="Añadir a favoritos">❤️</button>
+                                    <button class="add-to-cart">Comprar Ahora</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Producto 4 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+Shorts" alt="BAPE Shorts" class="product-front">
+                                <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Back+View" alt="BAPE Shorts Back" class="product-back">
+                            </div>
+                            <div class="product-info">
+                                <h3>Summer Month 04 Shorts</h3>
+                                <p class="product-desc">Shorts verano, talla M</p>
+                                <div class="product-price">
+                                    <span class="current-price">$38.50</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="wishlist-btn" title="Añadir a favoritos">❤️</button>
+                                    <button class="add-to-cart">Comprar Ahora</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Producto 5 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+Sneakers" alt="BAPE Sneakers" class="product-front">
+                                <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Side+View" alt="BAPE Sneakers Side" class="product-back">
+                                <div class="product-badge">Limited</div>
+                            </div>
+                            <div class="product-info">
+                                <h3>BAPE STA Sneakers</h3>
+                                <p class="product-desc">Edición limitada, talla 42</p>
+                                <div class="product-price">
+                                    <span class="current-price">$199.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="wishlist-btn" title="Añadir a favoritos">❤️</button>
+                                    <button class="add-to-cart">Comprar Ahora</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Producto 6 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+Backpack" alt="BAPE Backpack" class="product-front">
+                                <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Inside+View" alt="BAPE Backpack Inside" class="product-back">
+                            </div>
+                            <div class="product-info">
+                                <h3>BAPE Backpack 20L</h3>
+                                <p class="product-desc">Mochila resistente, capacidad 20L</p>
+                                <div class="product-price">
+                                    <span class="current-price">$79.99</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="wishlist-btn" title="Añadir a favoritos">❤️</button>
+                                    <button class="add-to-cart">Comprar Ahora</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Paginación -->
+                    <div class="store-pagination">
+                        <button class="pagination-btn prev" disabled>← Anterior</button>
+                        <div class="pagination-numbers">
+                            <button class="pagination-btn active">1</button>
+                            <button class="pagination-btn">2</button>
+                            <button class="pagination-btn">3</button>
+                            <span>...</span>
+                            <button class="pagination-btn">6</button>
+                        </div>
+                        <button class="pagination-btn next">Siguiente →</button>
+                    </div>
+                    
+                    <!-- Sección "Te podría gustar" -->
+                    <div class="you-might-like">
+                        <h2>Te podría gustar</h2>
+                        <div class="products-grid related-products">
+                            <!-- Productos relacionados -->
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="https://via.placeholder.com/200x250/000000/FFFFFF?text=BAPE+PhoneCase" alt="BAPE Phone Case" class="product-front">
+                                </div>
+                                <div class="product-info">
+                                    <h3>Phone Case BAPE</h3>
+                                    <p class="product-desc">Fundas premium para iPhone/Android</p>
+                                    <div class="product-price">
+                                        <span class="current-price">$29.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="https://via.placeholder.com/200x250/000000/FFFFFF?text=BAPE+Socks" alt="BAPE Socks" class="product-front">
+                                </div>
+                                <div class="product-info">
+                                    <h3>BAPE Socks Pack</h3>
+                                    <p class="product-desc">Pack de 3 pares, talla única</p>
+                                    <div class="product-price">
+                                        <span class="current-price">$24.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="product-card">
+                                <div class="product-image">
+                                    <img src="https://via.placeholder.com/200x250/000000/FFFFFF?text=BAPE+Beanie" alt="BAPE Beanie" class="product-front">
+                                </div>
+                                <div class="product-info">
+                                    <h3>BAPE Winter Beanie</h3>
+                                    <p class="product-desc">Gorro de invierno, lana premium</p>
+                                    <div class="product-price">
+                                        <span class="current-price">$35.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>BAPE</h3>
+                <p>La marca japonesa icónica conocida por su diseño atrevido y camuflaje único.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tienda.html" class="active">Tienda</a></li>
+                    <li><a href="AboutMe.html">About</a></li>
+                    <li><a href="estimacion.html">Estimación</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Envíos & Devoluciones</a></li>
+                    <li><a href="#">Guía de Tallas</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Conecta</h4>
+                <div class="social-icons">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 BAPE. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

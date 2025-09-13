@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAPE | Streetwear Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="assets/img/Bape-Shark-LOGO.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/img/Bape-Shark-LOGO.png" alt="BAPE Logo">
+                </a>
+            </div>
+            
+            <!-- BUSCADOR PRINCIPAL -->
+            <div class="search-hero">
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" id="main-search" placeholder="Buscar productos...">
+                        <button class="search-btn">🔍</button>
+
+                        <div class="image-search">
+                        <label for="image-search-input" class="image-search-btn">
+                            📸 
+                        </label>
+                        <input type="file" id="image-search-input" accept="image/*" hidden>
+                        </div>
+                        <div class="image-preview" id="image-preview"></div>
+                    </div>                 
+                    
+                </div>
+            </div>
+            
+            <div class="header-actions">
+                <div class="user-actions">
+                    <a href="login.html" class="user-icon">👤</a>
+                    <a href="#" class="cart-icon" id="cart-icon">🛒<span class="cart-count">0</span></a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn">☰</button>
+        </div>
+        
+        <nav class="main-nav" id="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="estimacion.html">Estimacion</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <button class="search-toggle" id="search-toggle">🔍 Mostrar buscador</button>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>STREETWEAR ESSENTIALS</h1>
+            <p>Descubre la nueva colección de BAPE con diseños exclusivos y ediciones limitadas</p>
+            <a href="#featured-products" class="cta-button">COMPRAR AHORA</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products" id="featured-products">
+        <div class="container">
+            <h2>Novedades</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+Hoodie" alt="BAPE Hoodie" class="product-front">
+                        <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Back+View" alt="BAPE Hoodie Back" class="product-back">
+                    </div>
+                    <div class="product-info">
+                        <h3>BAPE Shark Hoodie</h3>
+                        <p class="product-desc">Camuflaje completo, talla M</p>
+                        <p class="product-price">€249.99</p>
+                        <button class="add-to-cart" data-product="BAPE Shark Hoodie">Añadir al carrito</button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+T-Shirt" alt="BAPE T-Shirt" class="product-front">
+                        <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Back+View" alt="BAPE T-Shirt Back" class="product-back">
+                    </div>
+                    <div class="product-info">
+                        <h3>BAPE Classic Tee</h3>
+                        <p class="product-desc">Algodón 100%, talla L</p>
+                        <p class="product-price">€99.99</p>
+                        <button class="add-to-cart" data-product="BAPE Classic Tee">Añadir al carrito</button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+Caps" alt="BAPE Cap" class="product-front">
+                        <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Side+View" alt="BAPE Cap Side" class="product-back">
+                    </div>
+                    <div class="product-info">
+                        <h3>BAPE Shark Cap</h3>
+                        <p class="product-desc">Ajustable, única</p>
+                        <p class="product-price">€79.99</p>
+                        <button class="add-to-cart" data-product="BAPE Shark Cap">Añadir al carrito</button>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/000000/FFFFFF?text=BAPE+Sneakers" alt="BAPE Sneakers" class="product-front">
+                        <img src="https://via.placeholder.com/300x400/222222/FFFFFF?text=Side+View" alt="BAPE Sneakers Side" class="product-back">
+                    </div>
+                    <div class="product-info">
+                        <h3>BAPE STA Sneakers</h3>
+                        <p class="product-desc">Edición limitada, talla 42</p>
+                        <p class="product-price">€349.99</p>
+                        <button class="add-to-cart" data-product="BAPE STA Sneakers">Añadir al carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Products -->
+    <section class="all-products">
+        <div class="container">
+            <h2>Todos los Productos</h2>
+            <div class="products-grid" id="products-container">
+                <!-- Products will be loaded dynamically with JavaScript -->
+            </div>
+            <div class="pagination" id="pagination">
+                <!-- Pagination will be generated with JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Únete a la lista BAPE</h2>
+            <p>Recibe las últimas noticias sobre lanzamientos y eventos exclusivos</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <button type="submit">Suscribirse</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>BAPE</h3>
+                <p>La marca japonesa icónica conocida por su diseño atrevido y camuflaje único.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><a href="AboutMe.html">About</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Envíos & Devoluciones</a></li>
+                    <li><a href="#">Guía de Tallas</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Conecta</h4>
+                <div class="social-icons">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 BAPE. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button class="close-cart" id="close-cart">×</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-total">
+            <p>Total: <span id="cart-total-price">€0.00</span></p>
+            <button class="checkout-btn">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

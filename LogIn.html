@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - BAPE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="assets/img/Bape-Shark-LOGO.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="login-page">
+    <!-- Fondo Animado -->
+    <div class="animated-background">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/img/Bape-Shark-LOGO.png" alt="BAPE Logo">
+                </a>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><a href="estimacion.html">Estimacion</a></li>                    
+                    <li><a href="contacto.html">Contacto</a></li>                    
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <div class="header-divider"></div>
+
+    <!-- Main Content -->
+    <main class="login-main">
+        <div class="login-container">
+            <div class="login-wrapper">
+                <!-- Tarjeta de Login/Registro -->
+                <div class="auth-card" id="auth-card">
+                    <!-- Login Form -->
+                    <div class="auth-form login-form active">
+                        <div class="auth-header">
+                            <h2>Bienvenido de nuevo</h2>
+                            <p>Ingresa a tu cuenta BAPE</p>
+                        </div>
+                        
+                        <form class="auth-form-content">
+                            <div class="input-group">
+                                <label for="login-email">Email</label>
+                                <input type="email" id="login-email" placeholder="tu@email.com" required>
+                                <div class="input-icon">✉️</div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label for="login-password">Contraseña</label>
+                                <input type="password" id="login-password" placeholder="••••••••" required>
+                                <div class="input-icon">🔒</div>
+                                <button type="button" class="toggle-password">👁️</button>
+                            </div>
+                            
+                            <div class="form-options">
+                                <label class="remember-me">
+                                    <input type="checkbox" id="remember-me">
+                                    <span class="checkmark"></span>
+                                    Recordar sesión
+                                </label>
+                                <a href="#forgot-password" class="forgot-password-link">¿Olvidaste tu contraseña?</a>
+                            </div>
+                            
+                            <button type="submit" class="auth-btn primary-btn">
+                                <span>Iniciar Sesión</span>
+                                <div class="btn-loader"></div>
+                            </button>
+                        </form>
+                        
+                        <div class="auth-footer">
+                            <p>¿No tienes cuenta? <a href="#" class="switch-to-signup">Regístrate ahora</a></p>
+                        </div>
+                    </div>
+                    
+                    <!-- Signup Form -->
+                    <div class="auth-form signup-form">
+                        <div class="auth-header">
+                            <h2>Crear Cuenta</h2>
+                            <p>Únete a la comunidad BAPE</p>
+                        </div>
+                        
+                        <form class="auth-form-content">
+                            <div class="input-group">
+                                <label for="signup-name">Nombre completo</label>
+                                <input type="text" id="signup-name" placeholder="Tu nombre completo" required>
+                                <div class="input-icon">👤</div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label for="signup-email">Email</label>
+                                <input type="email" id="signup-email" placeholder="tu@email.com" required>
+                                <div class="input-icon">✉️</div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label for="signup-password">Contraseña</label>
+                                <input type="password" id="signup-password" placeholder="••••••••" required>
+                                <div class="input-icon">🔒</div>
+                                <button type="button" class="toggle-password">👁️</button>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label for="signup-confirm">Confirmar contraseña</label>
+                                <input type="password" id="signup-confirm" placeholder="••••••••" required>
+                                <div class="input-icon">🔒</div>
+                            </div>
+                            
+                            <div class="form-options">
+                                <label class="terms-agree">
+                                    <input type="checkbox" id="terms-agree" required>
+                                    <span class="checkmark"></span>
+                                    Acepto los <a href="#">términos y condiciones</a>
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="auth-btn primary-btn">
+                                <span>Crear Cuenta</span>
+                                <div class="btn-loader"></div>
+                            </button>
+                        </form>
+                        
+                        <div class="auth-footer">
+                            <p>¿Ya tienes cuenta? <a href="#" class="switch-to-login">Inicia sesión</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Forgot Password Modal -->
+                <div class="forgot-password-modal" id="forgot-password-modal">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Recuperar Contraseña</h3>
+                            <button class="close-modal">&times;</button>
+                        </div>
+                        
+                        <div class="password-steps">
+                            <!-- Paso 1: Ingresar email -->
+                            <div class="step step-1 active">
+                                <p>Ingresa tu email para recibir un código de verificación</p>
+                                <div class="input-group">
+                                    <input type="email" id="recovery-email" placeholder="tu@email.com" required>
+                                    <div class="input-icon">✉️</div>
+                                </div>
+                                <button class="auth-btn next-step">Enviar Código</button>
+                            </div>
+                            
+                            <!-- Paso 2: Ingresar código -->
+                            <div class="step step-2">
+                                <p>Ingresa el código que enviamos a tu email</p>
+                                <div class="verification-code">
+                                    <input type="text" maxlength="1" class="code-input">
+                                    <input type="text" maxlength="1" class="code-input">
+                                    <input type="text" maxlength="1" class="code-input">
+                                    <input type="text" maxlength="1" class="code-input">
+                                    <input type="text" maxlength="1" class="code-input">
+                                    <input type="text" maxlength="1" class="code-input">
+                                </div>
+                                <button class="auth-btn next-step">Verificar Código</button>
+                            </div>
+                            
+                            <!-- Paso 3: Nueva contraseña -->
+                            <div class="step step-3">
+                                <p>Ingresa tu nueva contraseña</p>
+                                <div class="input-group">
+                                    <input type="password" id="new-password" placeholder="Nueva contraseña" required>
+                                    <div class="input-icon">🔒</div>
+                                </div>
+                                <div class="input-group">
+                                    <input type="password" id="confirm-new-password" placeholder="Confirmar contraseña" required>
+                                    <div class="input-icon">🔒</div>
+                                </div>
+                                <button class="auth-btn" id="reset-password-btn">Cambiar Contraseña</button>
+                            </div>
+                            
+                            <!-- Paso 4: Confirmación -->
+                            <div class="step step-4">
+                                <div class="success-animation">
+                                    <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                                        <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none"/>
+                                        <path class="checkmark__check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                                    </svg>
+                                </div>
+                                <p>¡Contraseña cambiada exitosamente!</p>
+                                <button class="auth-btn close-success">Volver al Login</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>BAPE</h3>
+                <p>La marca japonesa icónica conocida por su diseño atrevido y camuflaje único.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><a href="AboutMe.html">About</a></li>
+                    <li><a href="login.html">Log in</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Envíos & Devoluciones</a></li>
+                    <li><a href="#">Guía de Tallas</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Conecta</h4>
+                <div class="social-icons">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 BAPE. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
